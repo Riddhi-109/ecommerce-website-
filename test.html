@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Store Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .product { border: 1px solid #ddd; padding: 15px; margin: 10px; border-radius: 5px; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>🛍️ Electronics Store Test</h1>
+    <div id="status">Testing connection...</div>
+    <div id="products"></div>
+
+    <script>
+        async function testStore() {
+            const statusDiv = document.getElementById('status');
+            const productsDiv = document.getElementById('products');
+            
+            try {
+                // Test API connection
+                statusDiv.innerHTML = '<p class="success">✅ Testing API connection...</p>';
+                const response = await fetch('http://localhost:5000/api/products');
+                
+                if (!response.ok) {
+                    throw new Error('API returned error: ' + response.status);
+                }
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    statusDiv.innerHTML = `<p class="success">✅ Connected! Found ${data.data.products.length} products</p>`;
+                    
+                    // Display products
+                    productsDiv.innerHTML = '<h2>📱 Products:</h2>' + 
+                        data.data.products.map(product => `
+                            <div class="product">
+                                <h3>${product.name}</h3>
+                                <p>${product.description}</p>
+                                <p><strong>$${product.price}</strong> | ${product.category} | ⭐ ${product.rating}</p>
+                            </div>
+                        `).join('');
+                } else {
+                    statusDiv.innerHTML = '<p class="error">❌ API returned error</p>';
+                }
+                
+            } catch (error) {
+                statusDiv.innerHTML = `<p class="error">❌ Connection failed: ${error.message}</p>
+                                      <p>Make sure the server is running on port 5000</p>`;
+            }
+        }
+        
+        testStore();
+    </script>
+</body>
+</html>

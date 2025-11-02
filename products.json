@@ -1,0 +1,253 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "category": "smartphones",
+      "brand": "apple",
+      "price": 999,
+      "originalPrice": 1099,
+      "images": ["iphone15-pro-1.jpg", "iphone15-pro-2.jpg"],
+      "description": "The ultimate iPhone experience with titanium design and powerful A17 Pro chip.",
+      "features": ["6.1\" Super Retina XDR", "A17 Pro Chip", "48MP Main Camera", "Titanium Design"],
+      "specifications": {
+        "storage": "128GB",
+        "color": "Natural Titanium",
+        "screen": "6.1\" OLED",
+        "camera": "48MP + 12MP + 12MP",
+        "battery": "3274 mAh"
+      },
+      "rating": 4.8,
+      "reviewCount": 1247,
+      "stock": 45,
+      "isFeatured": true,
+      "isNew": true,
+      "tags": ["new", "featured", "bestseller"]
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S24 Ultra",
+      "category": "smartphones",
+      "brand": "samsung",
+      "price": 1199,
+      "originalPrice": 1299,
+      "images": ["galaxy-s24-ultra-1.jpg", "galaxy-s24-ultra-2.jpg"],
+      "description": "Revolutionary smartphone with AI features and advanced S Pen functionality.",
+      "features": ["6.8\" Dynamic AMOLED", "Snapdragon 8 Gen 3", "200MP Camera", "Built-in S Pen"],
+      "specifications": {
+        "storage": "256GB",
+        "color": "Titanium Black",
+        "screen": "6.8\" AMOLED",
+        "camera": "200MP + 50MP + 12MP",
+        "battery": "5000 mAh"
+      },
+      "rating": 4.7,
+      "reviewCount": 892,
+      "stock": 32,
+      "isFeatured": true,
+      "isNew": true,
+      "tags": ["new", "featured", "ai"]
+    },
+    {
+      "id": 3,
+      "name": "MacBook Pro 16\"",
+      "category": "laptops",
+      "brand": "apple",
+      "price": 2399,
+      "originalPrice": 2499,
+      "images": ["macbook-pro-16-1.jpg", "macbook-pro-16-2.jpg"],
+      "description": "Supercharged by M3 Pro chip for exceptional performance in professional workflows.",
+      "features": ["M3 Pro Chip", "16\" Liquid Retina XDR", "18GB Unified Memory", "1TB SSD"],
+      "specifications": {
+        "processor": "Apple M3 Pro",
+        "ram": "18GB",
+        "storage": "1TB SSD",
+        "display": "16.2\" Liquid Retina XDR",
+        "graphics": "18-core GPU"
+      },
+      "rating": 4.9,
+      "reviewCount": 567,
+      "stock": 18,
+      "isFeatured": true,
+      "isNew": false,
+      "tags": ["featured", "professional", "creative"]
+    },
+    {
+      "id": 4,
+      "name": "Dell XPS 13 Plus",
+      "category": "laptops",
+      "brand": "dell",
+      "price": 1499,
+      "originalPrice": 1699,
+      "images": ["xps-13-plus-1.jpg", "xps-13-plus-2.jpg"],
+      "description": "Sleek, innovative design with invisible trackpad and capacitive function keys.",
+      "features": ["13.4\" 4K UHD+", "Intel Core i7", "16GB RAM", "512GB SSD", "Invisible Trackpad"],
+      "specifications": {
+        "processor": "Intel Core i7-1360P",
+        "ram": "16GB LPDDR5",
+        "storage": "512GB SSD",
+        "display": "13.4\" 4K UHD+",
+        "graphics": "Intel Iris Xe"
+      },
+      "rating": 4.6,
+      "reviewCount": 334,
+      "stock": 25,
+      "isFeatured": false,
+      "isNew": true,
+      "tags": ["new", "ultrabook", "premium"]
+    },
+    {
+      "id": 5,
+      "name": "AirPods Pro (2nd Gen)",
+      "category": "accessories",
+      "brand": "apple",
+      "price": 249,
+      "originalPrice": 279,
+      "images": ["airpods-pro-2-1.jpg", "airpods-pro-2-2.jpg"],
+      "description": "Advanced Active Noise Cancellation and immersive Spatial Audio experience.",
+      "features": ["Active Noise Cancellation", "Spatial Audio", "Adaptive EQ", "MagSafe Charging"],
+      "specifications": {
+        "battery": "6 hours (ANC on)",
+        "charging": "MagSafe Case",
+        "connectivity": "Bluetooth 5.3",
+        "waterResistance": "IPX4"
+      },
+      "rating": 4.8,
+      "reviewCount": 2156,
+      "stock": 120,
+      "isFeatured": true,
+      "isNew": false,
+      "tags": ["bestseller", "wireless", "noise-cancelling"]
+    },
+    {
+      "id": 6,
+      "name": "Samsung Galaxy Buds2 Pro",
+      "category": "accessories",
+      "brand": "samsung",
+      "price": 199,
+      "originalPrice": 229,
+      "images": ["galaxy-buds2-pro-1.jpg", "galaxy-buds2-pro-2.jpg"],
+      "description": "Intelligent ANC with 360 Audio for immersive sound experience.",
+      "features": ["Intelligent ANC", "360 Audio", "24-bit Hi-Fi", "Auto Switch"],
+      "specifications": {
+        "battery": "8 hours (ANC on)",
+        "charging": "Wireless",
+        "connectivity": "Bluetooth 5.3",
+        "waterResistance": "IPX7"
+      },
+      "rating": 4.5,
+      "reviewCount": 892,
+      "stock": 78,
+      "isFeatured": false,
+      "isNew": false,
+      "tags": ["wireless", "samsung", "audio"]
+    },
+    {
+      "id": 7,
+      "name": "Logitech MX Master 3S",
+      "category": "accessories",
+      "brand": "logitech",
+      "price": 99,
+      "originalPrice": 119,
+      "images": ["mx-master-3s-1.jpg", "mx-master-3s-2.jpg"],
+      "description": "Advanced wireless mouse for precision and comfort with silent clicking.",
+      "features": ["8K DPI Sensor", "Silent Clicks", "Fast Scrolling", "Multi-Device"],
+      "specifications": {
+        "sensor": "Darkfield 8,000 DPI",
+        "connectivity": "Bluetooth & USB Receiver",
+        "battery": "70 days",
+        "buttons": "7 programmable"
+      },
+      "rating": 4.7,
+      "reviewCount": 1243,
+      "stock": 56,
+      "isFeatured": false,
+      "isNew": false,
+      "tags": ["mouse", "wireless", "productivity"]
+    },
+    {
+      "id": 8,
+      "name": "Lenovo ThinkPad X1 Carbon",
+      "category": "laptops",
+      "brand": "lenovo",
+      "price": 1699,
+      "originalPrice": 1899,
+      "images": ["thinkpad-x1-1.jpg", "thinkpad-x1-2.jpg"],
+      "description": "Business laptop with military-grade durability and exceptional performance.",
+      "features": ["14\" 2.8K OLED", "Intel Core i7", "16GB RAM", "1TB SSD", "4G LTE"],
+      "specifications": {
+        "processor": "Intel Core i7-1365U",
+        "ram": "16GB LPDDR5",
+        "storage": "1TB SSD",
+        "display": "14\" 2.8K OLED",
+        "graphics": "Intel Iris Xe"
+      },
+      "rating": 4.6,
+      "reviewCount": 445,
+      "stock": 12,
+      "isFeatured": false,
+      "isNew": true,
+      "tags": ["new", "business", "durable"]
+    },
+    {
+      "id": 9,
+      "name": "Google Pixel 8 Pro",
+      "category": "smartphones",
+      "brand": "google",
+      "price": 899,
+      "originalPrice": 999,
+      "images": ["pixel-8-pro-1.jpg", "pixel-8-pro-2.jpg"],
+      "description": "Google's flagship with advanced AI features and exceptional camera system.",
+      "features": ["6.7\" Actua Display", "Google Tensor G3", "50MP Triple Camera", "7 Years Updates"],
+      "specifications": {
+        "storage": "128GB",
+        "color": "Obsidian",
+        "screen": "6.7\" LTPO OLED",
+        "camera": "50MP + 48MP + 48MP",
+        "battery": "5050 mAh"
+      },
+      "rating": 4.5,
+      "reviewCount": 678,
+      "stock": 28,
+      "isFeatured": false,
+      "isNew": true,
+      "tags": ["new", "android", "camera"]
+    },
+    {
+      "id": 10,
+      "name": "Apple Watch Series 9",
+      "category": "accessories",
+      "brand": "apple",
+      "price": 399,
+      "originalPrice": 429,
+      "images": ["apple-watch-9-1.jpg", "apple-watch-9-2.jpg"],
+      "description": "The most powerful Apple Watch with new double-tap gesture and brighter display.",
+      "features": ["S9 SiP Chip", "Double Tap Gesture", "2000-nit Display", "WatchOS 10"],
+      "specifications": {
+        "size": "45mm",
+        "connectivity": "GPS + Cellular",
+        "battery": "18 hours",
+        "waterResistance": "50m"
+      },
+      "rating": 4.7,
+      "reviewCount": 1567,
+      "stock": 65,
+      "isFeatured": true,
+      "isNew": true,
+      "tags": ["new", "featured", "wearable"]
+    }
+  ],
+  "categories": [
+    { "id": "smartphones", "name": "Smartphones", "count": 3 },
+    { "id": "laptops", "name": "Laptops", "count": 3 },
+    { "id": "accessories", "name": "Accessories", "count": 4 }
+  ],
+  "brands": [
+    { "id": "apple", "name": "Apple", "count": 4 },
+    { "id": "samsung", "name": "Samsung", "count": 2 },
+    { "id": "dell", "name": "Dell", "count": 1 },
+    { "id": "lenovo", "name": "Lenovo", "count": 1 },
+    { "id": "google", "name": "Google", "count": 1 },
+    { "id": "logitech", "name": "Logitech", "count": 1 }
+  ]
+}
